@@ -181,7 +181,7 @@ AI-Resume-Builder/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/ai-resume-builder.git
+git clone https://github.com/pradyumna-11/AI-Powered-Resume-Builder.git
 ```
 
 ```bash
